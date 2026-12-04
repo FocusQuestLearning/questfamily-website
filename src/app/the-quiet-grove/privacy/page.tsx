@@ -11,7 +11,7 @@ import { BotanicalMark, BotanicalSprig } from '@/components/quiet-grove/Botanica
  */
 
 const PRIVACY_EMAIL = 'support.questfamily@gmail.com'
-const LAST_UPDATED = 'October 23, 2026'
+const LAST_UPDATED = 'December 4, 2026'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy — Quietly Woven',
@@ -141,12 +141,26 @@ const sections: Section[] = [
     ),
   },
   {
+    id: 'review-access',
+    title: 'Review access',
+    body: (
+      <p>
+        For authorized Android app review, our access service and RevenueCat process an app installation
+        identifier to provide Premium without payment. Our service keeps a limited access record and
+        temporary abuse-prevention records. Review access does not send your writing, moods, PIN or
+        recovery email. Contact privacy support to request deletion of review-access records.
+      </p>
+    ),
+  },
+  {
     id: 'analytics',
     title: 'Analytics, tracking and advertising',
     body: (
       <p>
-        Quietly Woven does not include analytics, crash-reporting, advertising or tracking tools.
-        It shows no ads, and we do not use your information for advertising or sell it.
+        Quietly Woven shows no ads and does not include advertising trackers. We do not use your
+        information for advertising or sell it. RevenueCat processes purchase information and app or
+        installation identifiers to manage subscriptions and provide subscription analytics. These
+        requests do not include your journal writing or moods.
       </p>
     ),
   },
