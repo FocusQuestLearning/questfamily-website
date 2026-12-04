@@ -181,7 +181,8 @@ export default function QuietGrovePage() {
           <div className="mt-10 grid sm:grid-cols-2 gap-5 max-w-2xl mx-auto">
             <section className="rounded-2xl border border-[#ddd6c8] bg-[#f3eee2] p-6" aria-labelledby="apple-heading">
               <h3 id="apple-heading" className="text-xl text-[#1f3025]">iPhone &amp; iPad</h3>
-              <p className="mt-3 leading-relaxed text-[#3b4a3f]">App Store download link coming soon.</p>
+              <p className="mt-3 leading-relaxed text-[#3b4a3f]">Available now for iPhone and iPad.</p>
+              <a href="https://apps.apple.com/ca/app/quietly-woven/id6811666185" className="qg-button qg-button-dark mt-4">Download on the App Store</a>
             </section>
             <section className="rounded-2xl border border-[#ddd6c8] bg-[#f3eee2] p-6" aria-labelledby="android-heading">
               <h3 id="android-heading" className="text-xl text-[#1f3025]">Android</h3>
