@@ -58,7 +58,7 @@ export default function SunAndFernPage() {
         <div className="max-w-3xl mx-auto text-center space-y-5">
           <h2 className="font-display text-3xl font-bold text-forest">A little wonder for every family.</h2>
           <p className="leading-relaxed">Follow four familiar guides through Canadian adventures. Keep your discoveries, journal, collections and earned badges together in Sun &amp; Fern. If you already have the app, update your existing installation to retain your saved progress.</p>
-          <p className="text-sm leading-relaxed">Begin with free preview quests and discoveries. An optional Explorer Membership opens the wider adventure library. The store shows the current plans and local price before you confirm. The Apple App Store edition is coming soon.</p>
+          <p className="text-sm leading-relaxed">Begin with free preview quests and discoveries. An optional Explorer Membership opens the wider adventure library. The store shows the current plans and local price before you confirm. Download Sun &amp; Fern on the App Store or Google Play.</p>
           <Link href={SUN_AND_FERN_APP_URL} className="btn-primary inline-block">Find your next adventure</Link>
         </div>
       </section>

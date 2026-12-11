@@ -5,8 +5,8 @@ import { AppleAppStoreComingSoon, GooglePlayButton } from '@/components/GooglePl
 import { SUN_AND_FERN_GOOGLE_PLAY_URL } from '@/lib/constants'
 
 // Enable only after the Canadian public listing resolves to Sun & Fern.
-const APP_STORE_PUBLIC = false
-const APP_STORE_URL = 'https://apps.apple.com/ca/app/id6798818268'
+const APP_STORE_PUBLIC = true
+const APP_STORE_URL = 'https://apps.apple.com/ca/app/sun-fern/id6798818268'
 
 export const metadata: Metadata = {
   title: 'Get Sun & Fern | The Quest Family',
@@ -76,9 +76,7 @@ export default function GetSunAndFernPage() {
       </div>
 
       <p className="text-bark/70 text-sm leading-relaxed max-w-lg mx-auto mb-10">
-        The Sun &amp; Fern update is in review on Google Play, so the store may still display
-        the earlier SummerQuest name while the update is processed.
-        The iPhone and iPad download link will be available here when its public listing is ready.
+        Sun &amp; Fern is available on Google Play for Android and on the App Store for iPhone and iPad.
       </p>
 
       {/* Secondary navigation */}
