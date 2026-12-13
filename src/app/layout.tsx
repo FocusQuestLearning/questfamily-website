@@ -1,3 +1,4 @@
+import SiteLanguage from '@/components/SiteLanguage'
 import type { Metadata } from 'next'
 import './globals.css'
 import HeaderConditional from '@/components/HeaderConditional'
@@ -28,6 +29,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className="min-h-screen flex flex-col bg-cream">
+        <SiteLanguage />
         <HeaderConditional />
         <main className="flex-1">
           {children}
