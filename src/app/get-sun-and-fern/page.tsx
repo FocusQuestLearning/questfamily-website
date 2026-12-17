@@ -68,9 +68,17 @@ export default function GetSunAndFernPage() {
         <div className="space-y-4 text-bark leading-relaxed">
           <p><strong className="text-forest">Start free.</strong> Try a selection of nature quests and discovery cards. Keep notes on what your family finds in the free Nature Journal.</p>
           <p><strong className="text-forest">Unlock Explorer.</strong> Get every nature quest across Canada and the full Discovery Library. Choose monthly or yearly for the same Explorer access.</p>
-          <ul className="space-y-2">
-            <li><strong>Monthly:</strong> CA$9.99 per month.</li>
-            <li><strong>Yearly:</strong> CA$79.99 per year. <strong className="text-forest">Save CA$39.89</strong> before tax compared with 12 monthly payments (CA$119.88).</li>
+          <ul aria-label="Explorer Membership prices in Canada" className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <li className="rounded-xl border border-forest/20 bg-cream p-4">
+              <p className="text-sm font-bold text-forest">Monthly</p>
+              <p><strong className="font-display text-2xl text-forest">CA$9.99</strong> / month</p>
+            </li>
+            <li className="rounded-xl border-2 border-forest bg-cream p-4">
+              <p className="text-sm font-bold text-forest">Yearly</p>
+              <p><strong className="font-display text-2xl text-forest">CA$79.99</strong> / year</p>
+              <p className="mt-2 inline-block rounded-full bg-forest px-3 py-1 text-base font-bold text-cream">Save CA$39.89</p>
+              <p className="mt-2 text-sm">Before tax versus 12 monthly payments (CA$119.88).</p>
+            </li>
           </ul>
           <p className="text-sm">
             Canadian prices shown. Buy in the app through Google Play or the App Store where offered.
