@@ -40,8 +40,9 @@ const sections: LegalSection[] = [
     id: 'purchases',
     title: 'Sun & Fern purchases and external content',
     body: <>
-      <p>Optional Explorer Membership purchases and restores use Apple’s App Store or Google Play, depending on where you purchased. The store processes payment and transaction information; the app uses purchase status to determine membership access. The app does not receive your full payment-card number.</p>
-      <p>The app keeps a local membership-status record so it can manage access between store checks. This is separate from your journal and trail progress. There is no Quest Family email account to create for a Sun & Fern membership.</p>
+      <p>On iPhone and Android, optional Explorer Membership purchases and restores use Apple’s App Store or Google Play, depending on where you purchased. The store processes payment and transaction information; the app uses purchase status to determine membership access. The app does not receive your full payment-card number.</p>
+      <p>The app keeps a local membership-status record so it can manage access between store checks. This is separate from your journal and trail progress.</p>
+      <p>On desktop, a parent or guardian can sign in to Explorer Membership with their own email address and a one-time code. Neon verifies the sign-in, and a browser cookie keeps the parent signed in. Netlify hosts the desktop app. RevenueCat manages subscription records and Stripe processes payments. Your Nature Journal and trail progress stay on your device. For questions about your account data, contact <a href="mailto:support.questfamily@gmail.com">support.questfamily@gmail.com</a>.</p>
       <p>Some nature images can load from external image hosts. When an image is requested, that host receives network information such as your IP address and the image requested. This is separate from the journal and progress saved on your device.</p>
       <ul>
         <li><a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">Apple Privacy Policy</a></li>
@@ -81,7 +82,7 @@ const sections: LegalSection[] = [
       <ul>
         <li><strong>Sun & Fern journal:</strong> delete an individual entry in the journal, or use <em>Reset All Progress</em> in Settings to remove the app’s saved journal and progress from that device. Resetting is permanent.</li>
         <li><strong>Device storage:</strong> clearing app storage or removing the app can permanently remove local information. Any separate device backups or copies you have made are managed separately.</li>
-        <li><strong>Membership:</strong> manage or cancel it through the store where you purchased. Resetting progress, removing the app or emailing a privacy request does not cancel a subscription.</li>
+        <li><strong>Membership:</strong> manage or cancel it through the store where you purchased or, for a desktop subscription, through <em>Manage desktop membership</em>. Resetting progress, removing the app or emailing a privacy request does not cancel a subscription.</li>
         <li><strong>Information we hold:</strong> contact support to request access, correction or deletion, withdraw consent where applicable, or raise a privacy concern. We will explain any verification needed and any information we must retain under applicable law.</li>
       </ul>
       <p>We cannot remotely retrieve or erase a journal stored only on your device. Please do not send us the journal itself to request deletion.</p>
