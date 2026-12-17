@@ -64,15 +64,28 @@ export default function GetSunAndFernPage() {
       </div>
 
       <div className="nature-card bg-forest/5 border-forest/20 max-w-xl mx-auto mb-10 text-left">
-        <h2 className="font-display text-xl font-bold text-forest mb-3">Choose your Explorer Membership</h2>
-        <p className="text-bark leading-relaxed">
-          Sun &amp; Fern is free to download. Optional Explorer Membership is
-          CAD $9.99 per month or CAD $79.99 per year in Canada. Both plans unlock
-          the same broader adventure library.
-          Purchases take place inside the app through Google Play on Android or Apple on iPhone
-          and iPad when available. Your store confirms the available plans, local price, taxes
-          and renewal terms before you pay. Manage or cancel through the store account used to purchase.
-        </p>
+        <h2 className="font-display text-xl font-bold text-forest mb-3">Free vs. Explorer Membership</h2>
+        <div className="space-y-4 text-bark leading-relaxed">
+          <p><strong className="text-forest">Start free.</strong> Try a selection of nature quests and discovery cards. Keep notes on what your family finds in the free Nature Journal.</p>
+          <p><strong className="text-forest">Unlock Explorer.</strong> Get every nature quest across Canada and the full Discovery Library. Choose monthly or yearly for the same Explorer access.</p>
+          <ul aria-label="Explorer Membership prices in Canada" className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+            <li className="rounded-xl border border-forest/20 bg-cream p-4">
+              <p className="text-sm font-bold text-forest">Monthly</p>
+              <p><strong className="font-display text-2xl text-forest">CA$9.99</strong> / month</p>
+            </li>
+            <li className="rounded-xl border-2 border-forest bg-cream p-4">
+              <p className="text-sm font-bold text-forest">Yearly</p>
+              <p><strong className="font-display text-2xl text-forest">CA$79.99</strong> / year</p>
+              <p className="mt-2 inline-block rounded-full bg-forest px-3 py-1 text-base font-bold text-cream">Save CA$39.89</p>
+              <p className="mt-2 text-sm">Before tax versus 12 monthly payments (CA$119.88).</p>
+            </li>
+          </ul>
+          <p className="text-sm">
+            Canadian prices shown. Buy in the app through Google Play or the App Store where offered.
+            Your store confirms the available plans, price, taxes and renewal terms before you pay.
+            Manage or cancel through the store account used to purchase.
+          </p>
+        </div>
       </div>
 
       <p className="text-bark/70 text-sm leading-relaxed max-w-lg mx-auto mb-10">
