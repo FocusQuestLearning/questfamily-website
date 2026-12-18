@@ -55,6 +55,11 @@ export default function QuietGrovePage() {
               <Link href="#inside" className="py-3 text-[#efe6cf] underline underline-offset-4 hover:text-white">Take a look inside</Link>
             </div>
             <p className="mt-4 text-sm text-[#efe6cf]">Opens the free browser journal. <Link href="#availability" className="underline underline-offset-4">View Premium and mobile availability</Link></p>
+            <div className="mt-7 max-w-xl space-y-3 text-[#f8f2e6] text-center md:text-left">
+              <p className="qg-serif text-xl leading-snug">Make a little space for yourself.</p>
+              <p className="text-sm leading-relaxed text-[#efe6cf]">Find Quietly Woven in your App Store for local pricing.</p>
+              <a href="https://apps.apple.com/app/id6811666185" className="qg-button qg-button-light">Open in the App Store</a>
+            </div>
             <aside className="mt-7 max-w-xl rounded-2xl border border-[#c8b68c] bg-[#faf6ed] p-5 text-left text-[#1f3025]" aria-labelledby="christmas-offer-heading">
               <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#705c35]">Canadian App Store offer &middot; iPhone &amp; iPad</p>
               <h2 id="christmas-offer-heading" className="qg-serif mt-2 text-2xl">Quietly Woven Christmas offer</h2>
@@ -186,7 +191,7 @@ export default function QuietGrovePage() {
             <section className="rounded-2xl border border-[#ddd6c8] bg-[#f3eee2] p-6" aria-labelledby="apple-heading">
               <h3 id="apple-heading" className="text-xl text-[#1f3025]">iPhone &amp; iPad</h3>
               <p className="mt-3 leading-relaxed text-[#3b4a3f]">Available now for iPhone and iPad.</p>
-              <a href="https://apps.apple.com/ca/app/quietly-woven/id6811666185" className="qg-button qg-button-dark mt-4">Download on the App Store</a>
+              <a href="https://apps.apple.com/app/id6811666185" className="qg-button qg-button-dark mt-4">Download on the App Store</a>
             </section>
             <section className="rounded-2xl border border-[#ddd6c8] bg-[#f3eee2] p-6" aria-labelledby="android-heading">
               <h3 id="android-heading" className="text-xl text-[#1f3025]">Android</h3>
