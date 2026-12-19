@@ -11,12 +11,12 @@ const APP_STORE_URL = 'https://apps.apple.com/ca/app/sun-fern/id6798818268'
 export const metadata: Metadata = {
   title: 'Get Sun & Fern | The Quest Family',
   description:
-    'Find Sun & Fern for Android, check iPhone and iPad availability, and learn about Explorer Membership.',
+    'Open Sun & Fern in a desktop browser or download the app for Android, iPhone and iPad. Explore Canadian nature quests and keep a family Nature Journal.',
   alternates: { canonical: '/get-sun-and-fern/' },
   openGraph: {
     url: '/get-sun-and-fern/',
     title: 'Get Sun & Fern',
-    description: 'Download Sun & Fern for Android on Google Play.',
+    description: 'Explore Canadian nature quests in your desktop browser or download Sun & Fern for Android, iPhone and iPad.',
     siteName: 'The Quest Family',
     type: 'website',
   },
@@ -34,7 +34,7 @@ export default function GetSunAndFernPage() {
         priority
       />
       <span className="inline-block bg-amber/15 text-bark text-xs font-bold uppercase tracking-widest px-4 py-1 rounded-full mb-4">
-        Android · iPhone · iPad
+        Desktop · Android · iPhone · iPad
       </span>
 
       <h1 className="font-display text-4xl md:text-5xl text-forest font-bold mb-4 leading-tight">
@@ -43,11 +43,14 @@ export default function GetSunAndFernPage() {
 
       <p className="text-bark text-lg leading-relaxed max-w-xl mx-auto mb-10">
         Explore Canadian quests and discoveries with Fennick, Aria, Birch, and Moss.
-        Choose your platform below and check the store listing before your
-        family&apos;s first adventure.
+        Open the free adventures in your desktop browser or download the app for your next walk.
       </p>
 
-      <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4 mb-8">
+      <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center justify-center gap-4 mb-8">
+        <a href="https://summerquest.netlify.app/"
+          className="btn-outline min-h-14 inline-flex items-center justify-center px-6 py-3">
+          Open free desktop app
+        </a>
         <GooglePlayButton appName="Sun & Fern" href={SUN_AND_FERN_GOOGLE_PLAY_URL} />
         {APP_STORE_PUBLIC ? (
           <a href={APP_STORE_URL} target="_blank" rel="noopener noreferrer"
@@ -89,7 +92,7 @@ export default function GetSunAndFernPage() {
       </div>
 
       <p className="text-bark/70 text-sm leading-relaxed max-w-lg mx-auto mb-10">
-        Sun &amp; Fern is available on Google Play for Android and on the App Store for iPhone and iPad.
+        Desktop quests and the Nature Journal open without signing in. Your journal and trail progress stay in this browser.
       </p>
 
       {/* Secondary navigation */}
