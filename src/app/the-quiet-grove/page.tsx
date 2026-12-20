@@ -54,16 +54,25 @@ export default function QuietGrovePage() {
               <a href={QUIETLY_WOVEN_WEB_URL} className="qg-button qg-button-light">Open Quietly Woven <span aria-hidden="true">&rarr;</span></a>
               <Link href="#inside" className="py-3 text-[#efe6cf] underline underline-offset-4 hover:text-white">Take a look inside</Link>
             </div>
-            <aside className="mt-7 max-w-xl rounded-2xl border border-[#c8b68c] bg-[#faf6ed] p-5 text-left text-[#1f3025]" aria-labelledby="christmas-offer-heading">
-              <h2 id="christmas-offer-heading" className="qg-serif text-2xl">Christmas offer</h2>
-              <p className="mt-2 font-semibold">Available December 1–31, 2026, for eligible new subscribers in Canada.</p>
-              <ul className="mt-3 space-y-2 text-sm leading-relaxed">
-                <li><strong>CAD $49.99 for your first year</strong>, then CAD $79.99/year.</li>
-                <li><strong>CAD $7.99 for your first month</strong>, then CAD $9.99/month.</li>
-              </ul>
-              <p className="mt-3 text-sm leading-relaxed">Subscriptions renew automatically unless cancelled. Prices are before applicable taxes.</p>
-            </aside>
             <p className="mt-4 text-sm text-[#efe6cf]">Opens the free browser journal. <Link href="#availability" className="underline underline-offset-4">View Premium and mobile availability</Link></p>
+            <div className="mt-7 max-w-xl space-y-3 text-[#f8f2e6] text-center md:text-left">
+              <p className="qg-serif text-xl leading-snug">Make a little space for yourself.</p>
+              <p className="text-sm leading-relaxed text-[#efe6cf]">Find Quietly Woven in your App Store for local pricing.</p>
+              <a href="https://apps.apple.com/app/id6811666185" className="qg-button qg-button-light">Open in the App Store</a>
+            </div>
+            <aside className="mt-7 max-w-xl rounded-2xl border border-[#c8b68c] bg-[#faf6ed] p-5 text-left text-[#1f3025]" aria-labelledby="christmas-offer-heading">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#705c35]">Canadian App Store offer &middot; iPhone &amp; iPad</p>
+              <h2 id="christmas-offer-heading" className="qg-serif mt-2 text-2xl">Quietly Woven Christmas offer</h2>
+              <p className="mt-2 text-sm leading-relaxed">For eligible new subscribers in Canada, December 1&ndash;31, 2026. Not available in the browser or on Android.</p>
+              <div className="mt-4 rounded-xl border border-[#c8b68c] bg-[#f3eee2] p-4">
+                <p className="inline-block rounded-full bg-[#1f3025] px-3 py-1 text-sm font-bold text-[#f8f2e6]">Save CA$30 in your first year</p>
+                <p className="mt-2 text-2xl font-semibold">CA$49.99 <span className="text-sm font-normal">for your first year</span></p>
+                <p className="mt-1 text-sm leading-relaxed">Renews at CA$79.99/year unless cancelled.</p>
+              </div>
+              <p className="mt-3 text-sm leading-relaxed"><strong>Prefer monthly? CA$7.99 for your first month</strong>, then CA$9.99/month unless cancelled.</p>
+              <p className="mt-2 text-sm leading-relaxed">Both plans unlock all 114 Rituals, the full Reflection Library and the Mood Calendar. Prices are before applicable taxes.</p>
+              <a href="https://apps.apple.com/ca/app/quietly-woven/id6811666185" className="qg-button qg-button-dark mt-4">View on the Canadian App Store</a>
+            </aside>
           </div>
           <figure className="mx-auto w-full max-w-[300px] md:max-w-[310px]">
             <div className="overflow-hidden rounded-[2rem] border-[6px] border-[#f3eee2] bg-[#f3eee2] shadow-2xl">
@@ -182,7 +191,7 @@ export default function QuietGrovePage() {
             <section className="rounded-2xl border border-[#ddd6c8] bg-[#f3eee2] p-6" aria-labelledby="apple-heading">
               <h3 id="apple-heading" className="text-xl text-[#1f3025]">iPhone &amp; iPad</h3>
               <p className="mt-3 leading-relaxed text-[#3b4a3f]">Available now for iPhone and iPad.</p>
-              <a href="https://apps.apple.com/ca/app/quietly-woven/id6811666185" className="qg-button qg-button-dark mt-4">Download on the App Store</a>
+              <a href="https://apps.apple.com/app/id6811666185" className="qg-button qg-button-dark mt-4">Download on the App Store</a>
             </section>
             <section className="rounded-2xl border border-[#ddd6c8] bg-[#f3eee2] p-6" aria-labelledby="android-heading">
               <h3 id="android-heading" className="text-xl text-[#1f3025]">Android</h3>
