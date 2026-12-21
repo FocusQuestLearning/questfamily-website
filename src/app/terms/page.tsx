@@ -44,6 +44,13 @@ const sections: LegalSection[] = [
     </>,
   },
   {
+    id: 'desktop-membership',
+    title: 'Desktop Explorer Membership',
+    body: <>
+      <p>Desktop Explorer Membership is purchased separately through the browser checkout. Review the price, currency, taxes, billing period and renewal terms before paying. Your subscription renews unless you cancel before the next renewal. To manage or cancel a desktop subscription, use <em>Manage desktop membership</em>. For billing or refund help, contact <a href="mailto:support.questfamily@gmail.com">support.questfamily@gmail.com</a>. Your rights under applicable law still apply.</p>
+    </>,
+  },
+  {
     id: 'local-data',
     title: 'Your local data',
     body: <>

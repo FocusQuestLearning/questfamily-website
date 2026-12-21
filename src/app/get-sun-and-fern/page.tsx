@@ -84,9 +84,13 @@ export default function GetSunAndFernPage() {
             </li>
           </ul>
           <p className="text-sm">
-            Canadian prices shown. Buy in the app through Google Play or the App Store where offered.
-            Your store confirms the available plans, price, taxes and renewal terms before you pay.
-            Manage or cancel through the store account used to purchase.
+            Canadian prices shown. On Android, iPhone and iPad, your store confirms the price,
+            taxes and renewal terms. Manage or cancel mobile purchases in that store.
+          </p>
+          <p className="text-sm">
+            On desktop, a parent signs in by email to buy Explorer. The browser checkout shows
+            the total and renewal terms before payment. Use <em>Manage desktop membership</em> to
+            manage or cancel. Desktop and mobile memberships are separate.
           </p>
         </div>
       </div>
