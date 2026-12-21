@@ -60,18 +60,19 @@ export default function QuietGrovePage() {
               <p className="text-sm leading-relaxed text-[#efe6cf]">Find Quietly Woven in your App Store for local pricing.</p>
               <a href="https://apps.apple.com/app/id6811666185" className="qg-button qg-button-light">Open in the App Store</a>
             </div>
-            <aside className="mt-7 max-w-xl rounded-2xl border border-[#c8b68c] bg-[#faf6ed] p-5 text-left text-[#1f3025]" aria-labelledby="christmas-offer-heading">
-              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#705c35]">Canadian App Store offer &middot; iPhone &amp; iPad</p>
-              <h2 id="christmas-offer-heading" className="qg-serif mt-2 text-2xl">Quietly Woven Christmas offer</h2>
-              <p className="mt-2 text-sm leading-relaxed">For eligible new subscribers in Canada, December 1&ndash;31, 2026. Not available in the browser or on Android.</p>
+            <aside className="mt-7 max-w-xl rounded-2xl border border-[#c8b68c] bg-[#faf6ed] p-5 text-left text-[#1f3025]" aria-labelledby="premium-price-heading">
+              <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#705c35]">Quietly Woven Premium &middot; iPhone &amp; iPad</p>
+              <h2 id="premium-price-heading" className="qg-serif mt-2 text-2xl">A little more room for yourself.</h2>
+              <p className="mt-2 text-sm leading-relaxed">More affordable everyday pricing, this Christmas and beyond. Find your local monthly and yearly prices in the App Store.</p>
               <div className="mt-4 rounded-xl border border-[#c8b68c] bg-[#f3eee2] p-4">
-                <p className="inline-block rounded-full bg-[#1f3025] px-3 py-1 text-sm font-bold text-[#f8f2e6]">Save CA$30 in your first year</p>
-                <p className="mt-2 text-2xl font-semibold">CA$49.99 <span className="text-sm font-normal">for your first year</span></p>
-                <p className="mt-1 text-sm leading-relaxed">Renews at CA$79.99/year unless cancelled.</p>
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#705c35]">Canadian App Store pricing</p>
+                <p className="mt-3 inline-block rounded-full bg-[#1f3025] px-3 py-1 text-sm font-bold text-[#f8f2e6]">Save CA$31.89 a year</p>
+                <p className="mt-2 text-2xl font-semibold">CA$39.99 <span className="text-sm font-normal">per year</span></p>
+                <p className="mt-1 text-sm leading-relaxed">Equivalent to CA$3.33/month; billed annually. Compared with 12 monthly payments.</p>
               </div>
-              <p className="mt-3 text-sm leading-relaxed"><strong>Prefer monthly? CA$7.99 for your first month</strong>, then CA$9.99/month unless cancelled.</p>
-              <p className="mt-2 text-sm leading-relaxed">Both plans unlock all 114 Rituals, the full Reflection Library and the Mood Calendar. Prices are before applicable taxes.</p>
-              <a href="https://apps.apple.com/ca/app/quietly-woven/id6811666185" className="qg-button qg-button-dark mt-4">View on the Canadian App Store</a>
+              <p className="mt-3 text-sm leading-relaxed"><strong>Prefer monthly? CA$5.99/month.</strong></p>
+              <p className="mt-2 text-sm leading-relaxed">Both plans unlock all 114 Rituals, the full Reflection Library and the Mood Calendar. Canadian prices are before applicable taxes. Subscriptions renew unless cancelled. Your local price and terms are shown before purchase.</p>
+              <a href="https://apps.apple.com/app/id6811666185" className="qg-button qg-button-dark mt-4">See local App Store pricing</a>
             </aside>
           </div>
           <figure className="mx-auto w-full max-w-[300px] md:max-w-[310px]">
@@ -126,10 +127,10 @@ export default function QuietGrovePage() {
               <li>The Mood Calendar and 30-day mood history.</li>
             </ul>
             <p className="mt-6 pt-5 border-t border-[#c8b68c]/50 text-lg font-semibold leading-relaxed text-[#1f3025]">
-              Canadian Premium pricing: $9.99/month or $79.99/year.
+              Canadian App Store: CA$5.99/month or CA$39.99/year.
             </p>
             <p className="mt-2 text-sm leading-relaxed text-[#4c5a4d]">
-              Prices in CAD, before applicable taxes; the annual plan is billed once a year. Sign in with a verified email to choose a Premium plan in the browser. Final pricing, taxes and renewal terms are confirmed before purchase.
+              App Store pricing is shown in CAD, before applicable taxes; the annual plan is billed once a year. For the browser edition, sign in with a verified email to see available plans, final pricing, taxes and renewal terms before purchase.
             </p>
             <Link href="#availability" className="inline-block mt-4 py-1 text-[#345b43] font-semibold underline underline-offset-4">
               Explore access options &rarr;
@@ -157,10 +158,10 @@ export default function QuietGrovePage() {
             </summary>
             <p className="px-5 pb-6 text-base leading-relaxed text-[#3b4a3f]">
               Premium includes the complete Ritual collections, the full Reflection Library, a wider collection
-              of quotes, personal Insights, the Mood Calendar and 30-day mood history. Canadian Premium pricing:
-              CAD $9.99/month or $79.99/year, before applicable taxes. The annual plan is billed once a year.
-              Sign in with a verified email to choose a Premium plan in the browser. Final pricing, taxes and renewal
-              terms are shown before purchase.
+              of quotes, personal Insights, the Mood Calendar and 30-day mood history. Canadian App Store pricing:
+              CA$5.99/month or CA$39.99/year, before applicable taxes. The annual plan is billed once a year.
+              In the browser edition, sign in with a verified email to see current plans, pricing, taxes and renewal
+              terms before purchase.
             </p>
           </details>
           <details className="rounded-2xl border border-[#ddd6c8] bg-[#faf6ed]">
